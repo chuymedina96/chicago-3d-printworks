@@ -1,6 +1,6 @@
 # Chicago 3D Print Works — Quote Frontend
 
-React application for chicago3dprintworks.com. Lets customers upload a 3D mesh file and get an instant price quote — including material selection, live price recalculation, a multi-part workspace, and PDF export.
+React application for Chicago 3D Print Works (live at https://chicago3dprintworks.onrender.com). Lets customers upload a 3D mesh file and get an instant price quote — including material selection, live price recalculation, a multi-part workspace, and PDF export.
 
 Deployed separately to Heroku. Backend lives in `../quote_backend`.
 
@@ -40,7 +40,7 @@ docker compose up frontend
 
 # Or build directly, passing the backend URL at build time
 docker build \
-  --build-arg REACT_APP_API_BASE=https://your-backend.herokuapp.com \
+  --build-arg REACT_APP_API_BASE=https://c3dpw-quote-api.onrender.com \
   -t c3dpw-frontend \
   ./quote-frontend
 
